@@ -2,7 +2,7 @@
 import os
 
 os.environ["LANGCHAIN_TRACING_V2"] = "true"
-os.environ["LANGCHAIN_PROJECT"] = "cinematch-production"
+os.environ["LANGCHAIN_PROJECT"] = "flicksage-production"
 # os.environ["LANGCHAIN_API_KEY"] = "your-key"
 
 # All LangChain/LangGraph calls are now automatically traced - no other changes needed.

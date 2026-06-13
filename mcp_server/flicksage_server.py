@@ -7,7 +7,7 @@ import mcp.types as types
 from mcp.server import Server
 from mcp.server.stdio import stdio_server
 
-server = Server("cinematch-tools")
+server = Server("flicksage-tools")
 
 MOVIES = [
     {"title": "Se7en", "year": 1995, "genre": "thriller", "rating": 8.6},
